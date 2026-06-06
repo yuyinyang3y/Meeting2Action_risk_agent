@@ -1,0 +1,9 @@
+name: risk-agent
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      # 核心功能无第三方依赖；按需取消注释：
+      # - openai>=1.0.0
